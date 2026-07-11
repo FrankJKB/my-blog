@@ -13,7 +13,7 @@ const { flush = false } = Astro.props;
       </p>
     </div>
     <div>
-      <div class="text-xs font-medium uppercase tracking-wider text-muted-foreground">Sections</div>
+      <div class="text-xs font-medium uppercase tracking-wider text-muted-foreground">Categories</div>
       <ul class="mt-3 space-y-2 text-sm">
         {
           categories.slice(0, 5).map((category) => (
@@ -44,7 +44,6 @@ const { flush = false } = Astro.props;
   <div class="border-t border-border/60">
     <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-5 py-5 text-xs text-muted-foreground sm:flex-row sm:items-center">
       <div>&copy; {new Date().getFullYear()} {SITE.name}.</div>
-      <div>Made with Astro. TEMPLATE.</div>
     </div>
   </div>
 </footer>

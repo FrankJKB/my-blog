@@ -3,7 +3,9 @@ import { Image } from "astro:assets";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PostCard from "../components/PostCard.astro";
 import Icon from "../components/Icon.astro";
-import universeImage from "../assets/universe-featureimage.jpg"
+import universeImage from "../assets/universe-featureimage.jpg";
+import fractalImage from "../assets/fractals-image.jpg";
+
 import {
   SITE,
   categories,
@@ -26,7 +28,7 @@ const latest = (await sortedPosts()).filter((post) => post.slug !== featured.slu
 >
   <section class="relative -mt-[calc(4rem+2px)] min-h-[calc(100svh-2rem)] overflow-hidden border-b border-border/60 pt-[calc(4rem+2px)] sm:min-h-[760px]">
     <Image
-      src={universeImage}
+      src={fractalImage}
       alt=""
       class="absolute inset-0 h-full w-full object-cover object-center"
       loading="eager"
