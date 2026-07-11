@@ -42,7 +42,6 @@ export const featuredPost = async () => {
   const sorted = await sortedPosts();
   return sorted.find((post) => post.featured) ?? sorted[0];
 };
-export const popularPosts = async () => (await sortedPosts()).slice(0, 4);
 export const relatedPosts = async (post, n = 3) =>
   (await sortedPosts())
     .filter((candidate) => candidate.slug !== post.slug)

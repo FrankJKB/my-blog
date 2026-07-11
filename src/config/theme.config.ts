@@ -21,20 +21,21 @@ export const NAVIGATION = [
 ];
 
 export const categories = [
-  { slug: "essays", name: "Essays" },
-  { slug: "design", name: "Design" },
-  { slug: "engineering", name: "Engineering" },
-  { slug: "field-notes", name: "Field Notes" },
-  { slug: "interviews", name: "Interviews" }
+  { slug: "spirituality", name: "Spirituality" },
+  { slug: "sciencefiction", name: "Science Fiction" },
+  { slug: "psychedelics", name: "Psychedelics" },
+  { slug: "psychology", name: "Psychology" },
+  { slug: "technology", name: "Technology" },
+  { slug: "philosophy", name: "Philosophy" }
 ];
 
 export const tags = [
-  { slug: "writing", name: "Writing" },
-  { slug: "typography", name: "Typography" },
-  { slug: "minimalism", name: "Minimalism" },
-  { slug: "tools", name: "Tools" },
-  { slug: "travel", name: "Travel" },
-  { slug: "process", name: "Process" },
-  { slug: "web", name: "Web" },
-  { slug: "books", name: "Books" }
+  { slug: "meditation", name: "Meditation" },
+  { slug: "alteredstates", name: "Altered States" },
+  { slug: "ai", name: "AI" },
+  { slug: "books", name: "Books" },
+  { slug: "paradoxes", name: "Paradoxes" },
+  { slug: "consciousness", name: "Consciousness" },
+  { slug: "relationships", name: "Relationships" },
+  { slug: "curiosity", name: "Curiosity" }
 ];

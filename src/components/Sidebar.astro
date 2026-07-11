@@ -1,10 +1,9 @@
 ---
 import Icon from "./Icon.astro";
 import PostCard from "./PostCard.astro";
-import { categories, tags, popularPosts, sortedPosts } from "../lib/blog-data.js";
+import { categories, tags, sortedPosts } from "../lib/blog-data.js";
 
 const recent = (await sortedPosts()).slice(0, 4);
-const popular = await popularPosts();
 ---
 
 <aside class="space-y-10">
