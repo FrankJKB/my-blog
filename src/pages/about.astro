@@ -6,7 +6,7 @@ import { SITE, authors } from "../lib/blog-data.js";
 
 <BaseLayout
   title={`About - ${SITE.name}`}
-  description={`About ${SITE.name}: an independent magazine on writing, design, and the slow web.`}
+  description={`About ${SITE.name}: Questions, ideas, and reflections from the edge of understanding.`}
   canonical="/about"
 >
   <div class="mx-auto max-w-3xl px-5 py-12">
@@ -21,34 +21,14 @@ import { SITE, authors } from "../lib/blog-data.js";
 
     <div class="prose-article mt-10">
       <p>
-        {SITE.name} began as a folder of notes, drafts, and half-finished essays &mdash; the kind of writing that doesn't survive the timeline. We started publishing it here because we wanted somewhere slower to read, and somewhere slower to write.
+        {SITE.name} is a collection of questions, ideas, and reflections gathered along the journey of trying to understand what it means to be human.
       </p>
       <p>
-        The magazine is independent, occasional, and unsponsored. We publish when the work is ready and not before. There are no trackers, no pop-ups, and no infinite scroll. Just sentences, photographs, and the occasional conversation.
+        This blog explores the fascinating intersections between psychology, philosophy, science, spirituality, psychedelics, technology, and the stories we tell about ourselves and the universe. From the mysteries of consciousness to the paradoxes of existence, from personal growth to the future of humanity, each article is an attempt to explore interesting thoughts and ideas about reality.
       </p>
-      <h2 id="what-we-publish">What we publish</h2>
       <p>
-        Essays on writing, design, and the craft of the web. Field notes from places we love. Interviews with people who make things with their hands. The occasional photograph, when one is worth printing.
+        This is a digital notebook for the nerdy part in me. I hope you find something here that sparks your curiosity or inspires you to think differently about the world.
       </p>
-      <h2 id="who-we-are">Who we are</h2>
-      <p>A small editorial team, scattered across three time zones, who would rather be reading.</p>
     </div>
-
-    <section class="mt-12 border-t border-border pt-10">
-      <h2 class="font-serif text-2xl font-semibold">Contributors</h2>
-      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {
-          authors.map((author) => (
-            <a href={`/authors/${author.slug}`} class="group flex items-start gap-3">
-              <img src={author.avatar} alt="" width="48" height="48" class="h-12 w-12 rounded-full" />
-              <div>
-                <div class="font-serif text-base font-semibold group-hover:text-primary">{author.name}</div>
-                <div class="mt-1 text-sm text-muted-foreground">{author.bio}</div>
-              </div>
-            </a>
-          ))
-        }
-      </div>
-    </section>
   </div>
 </BaseLayout>

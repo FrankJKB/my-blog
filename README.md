@@ -1,6 +1,6 @@
 # QuietPages - Astro Magazine Theme
 
-[![Quiet Pages theme preview](./preview.webp)](https://quietpages-eta.vercel.app/)
+[![RAM | Random Access Memories theme preview](./preview.webp)](https://quietpages-eta.vercel.app/)
 
 ![Version 2.1.0](https://img.shields.io/badge/Version-2.1.0-111827?style=for-the-badge)
 ![Astro 7](https://img.shields.io/badge/Astro-7-ff5d01?style=for-the-badge&logo=astro&logoColor=white)
@@ -74,7 +74,6 @@ The main theme settings live in [`src/config/theme.config.ts`](./src/config/them
 - `NAVIGATION`
 - `CONTACT`
 - `FORMS`
-- `SOCIAL_LINKS`
 - authors, categories, and tags
 
 Blog query helpers live in [`src/lib/blog-data.js`](./src/lib/blog-data.js).

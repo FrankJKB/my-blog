@@ -5,7 +5,7 @@ import Footer from "../components/Footer.astro";
 import { SITE, imageSrc } from "../lib/blog-data.js";
 
 const {
-  title = `${SITE.name} - A quiet magazine on writing, design, and the slow web`,
+  title = `${SITE.name} - Questions, ideas, and reflections from the edge of understanding.`,
   description = SITE.description,
   canonical,
   ogType = "website",
@@ -63,7 +63,6 @@ const ogImageUrl = absoluteUrl(ogImage);
       type="font/woff2"
       crossorigin
     />
-    <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
     {
       jsonLd && (
         <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

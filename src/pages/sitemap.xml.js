@@ -24,12 +24,7 @@ export async function GET() {
       path: `/tags/${tag.slug}`,
       changefreq: "weekly",
       priority: "0.4",
-    })),
-    ...authors.map((author) => ({
-      path: `/authors/${author.slug}`,
-      changefreq: "monthly",
-      priority: "0.5",
-    })),
+    }))
   ];
 
   const urls = entries.map((entry) =>

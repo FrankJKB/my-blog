@@ -1,7 +1,7 @@
 {
-  "name": "My Blog",
+  "name": "RAM | Random Access Memories",
   "version": "2.1.0",
-  "description": "A quiet personal blog.",
+  "description": "Questions, ideas, and reflections from the edge of understanding.",
   "private": true,
   "license": "MIT",
   "type": "module",
