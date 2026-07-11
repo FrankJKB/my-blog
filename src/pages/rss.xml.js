@@ -14,7 +14,6 @@ export async function GET() {
       `      <link>${link}</link>`,
       `      <guid isPermaLink="true">${link}</guid>`,
       `      <pubDate>${new Date(post.date).toUTCString()}</pubDate>`,
-      author ? `      <dc:creator>${esc(author.name)}</dc:creator>` : "",
       `      <description>${esc(post.excerpt)}</description>`,
       "    </item>",
     ]

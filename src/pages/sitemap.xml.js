@@ -1,4 +1,4 @@
-import { SITE, authors, categories, sortedPosts, tags } from "../lib/blog-data.js";
+import { SITE, categories, sortedPosts, tags } from "../lib/blog-data.js";
 
 const BASE_URL = SITE.url || "";
 
